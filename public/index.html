@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>Sora Dashboard</title>
+<style>
+  body { background:#0d1117; color:#e6edf3; font-family:monospace; padding:20px; }
+  textarea { width:100%; height:300px; background:#111; color:#0f0; font-family:monospace; }
+  button { padding:10px 20px; margin-top:10px; font-size:16px; cursor:pointer; }
+  .scene { margin:15px 0; padding:10px; border:1px solid #333; border-radius:6px; }
+  progress { width:100%; height:12px; }
+  video { width:100%; margin-top:5px; border-radius:6px; }
+</style>
+</head>
+<body>
+  <h2>🎬 Sora Local Dashboard</h2>
+  <textarea id="jsonInput" placeholder='{"model":"sora-1","inputs":[...]}'></textarea><br>
+  <button id="runBtn">Generate Scenes</button>
+  <div id="scenes"></div>
+  <div id="final"></div>
+  <script src="client.js"></script>
+</body>
+</html>
